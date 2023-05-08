@@ -43,4 +43,4 @@
     <version>1.6.0-BETA</version>
     <scope>provided</scope>
   </dependency>
-</dependencies>```
+</dependencies>
