@@ -26,3 +26,20 @@
 <p align="center">This is new way of adding features to RandomLootChest. All of the things that are not supposed to be in RandomLootChest, will be published as an addon/extension! Of course, the community also can create new features by creating extensions to this plugin!</p>
 
 <h1 align="center">How to create an Extension?</h1>
+<p>It's useful for those, who wants more than plugin offers itself. If you want to create for yourself or for RandomLootChest community, it's pretty simple! But first you need is that to add RandomLootChest dependency.</p>
+
+`<repositories>
+  <repository>
+    <id>rlc-repo</id>
+    <url>https://jitpack.io/</url>
+  </repository>
+</repositories>
+
+<dependencies>
+  <dependency>
+    <groupId>com.github.DreamDevs</groupId>
+    <artifactId>RandomLootChest</artifactId>
+    <version>1.6.0-BETA</version>
+    <scope>provided</scope>
+  </dependency>
+</dependencies>`
