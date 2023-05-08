@@ -44,3 +44,34 @@
     <scope>provided</scope>
   </dependency>
 </dependencies>
+```
+
+<p>Let's get into it! There are few requirements if you want your extension to work:
+<ul><li>Main class of your Extension project</li>
+<li>extension.yml have 4 attributes (3 of them are required to work)</li></ul>
+
+So, first we need to know is how to fill extension.yml file. Let's start with all things that we can put into this file:
+<ul><li><b>name</b> - it's an Extension name</li>
+<li><b>main</b> - this is really important one, here you put path to your class, like: me.dreamdevs.github.randomlootchest.RandomLootChestMain</li>
+<li><b>version</b> - it's version of your project</li>
+<li><b>author</b> - it's an optional one, but you can put your name here</li>
+<br>
+Let's start with some coding...
+
+```
+package example.ExampleMain;
+
+public class ExampleMain extends Extension {
+
+    @Override
+    public void onExtensionEnable() {
+        // Do something on extension enable
+    }
+
+    @Override
+    public void onExtensionDisable() {
+        // Do something on extension disable
+    }
+
+}
+```
