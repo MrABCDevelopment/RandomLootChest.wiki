@@ -21,4 +21,45 @@
 </p>
 
 <h2 align="center">Messages configuration - messages.yml</h2>
-<p align="center">Change messages in this file! Hex colours are supported!</p>
+
+```
+messages:
+  loaded-messages: '&aLoaded {MESSAGES} messages!'
+  not-player: '&cConsole cannot perform this command!'
+  chest-command-correct-usage: '&cCorrect usage /randomlootchest <subcommand>'
+  chest-command-reload: '&aReloaded all configuration files!'
+  locations-saved: '&aSaved all chests locations!'
+  add-chest: '&aAdded new chest: {CHEST}&a at location: {LOCATION}!'
+  remove-chest: '&cRemoved chest!'
+  gamechest-cooldown: 'Please wait {TIME} to open this chest!'
+  found-money: 'You found: {MONEY}$'
+  lost-money: 'You lost: {MONEY}$'
+  hologram-on-chest: '&cTime to open chest: {TIME}'
+  combat-cooldown: '&cYou cannot open any chest when you are in combat!'
+```
+
+<h2 align="center">Items configuration - items.yml</h2>
+
+```
+Items:
+  example:
+    Material: STONE
+    Amount: 64
+    DisplayName: '&6Example Stone'
+    Chance: 0.9
+```
+
+<h2 align="center">Starter items configuration - starter.yml</h2>
+
+```
+lore-id-text: '&6Starter Item'
+
+use-starter-items: true
+
+starter-items:
+  - IRON_HELMET:1
+  - IRON_CHESTPLATE:1
+  - IRON_LEGGINGS:1
+  - IRON_BOOTS:1
+  - IRON_SWORD:1:&b&This sword:&7Is the best;&8in the world!
+```
