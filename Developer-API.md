@@ -38,7 +38,7 @@
 
 <dependencies>
   <dependency>
-    <groupId>com.github.DreamDevs</groupId>
+    <groupId>com.github.MrABCDevelopment</groupId>
     <artifactId>RandomLootChest</artifactId>
     <version>1.6.0-BETA</version>
     <scope>provided</scope>
