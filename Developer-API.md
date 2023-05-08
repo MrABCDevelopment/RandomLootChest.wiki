@@ -27,8 +27,8 @@
 
 <h1 align="center">How to create an Extension?</h1>
 <p>It's useful for those, who wants more than plugin offers itself. If you want to create for yourself or for RandomLootChest community, it's pretty simple! But first you need is that to add RandomLootChest dependency.</p>
-```
-<repositories>
+
+```<repositories>
   <repository>
     <id>rlc-repo</id>
     <url>https://jitpack.io/</url>
