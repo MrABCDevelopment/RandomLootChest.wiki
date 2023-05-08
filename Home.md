@@ -21,6 +21,7 @@
     <li><b>Developer API</b></li>
     <li><b>RandomLootChest Extensions - new and experimental way to create some features by community (look at the Developer API section)</b></li>
     <li><b>Flexible adding items to several chests</b></li>
+    <li><b>Many chests features!</b></li>
     <li><b>Starter items feature</b></li>
   </ul></p>
 
