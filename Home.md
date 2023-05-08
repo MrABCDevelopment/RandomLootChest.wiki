@@ -37,3 +37,5 @@
     <li><b>/randomlootchest chests</b> - shows chests, information about them</li>
     <li><b>/randomlootchest extensions</b> - basic menu, where you can find all extensions installed on server</li>
   </ul></p>
+
+<p align="center">This wiki is in beta time, so there might be not all information that should be placed on wiki.</p>
