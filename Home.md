@@ -7,7 +7,7 @@
 
 <p align="center"><b>RandomLootChest</b> is a Minecraft plugin that allows create custom chests, add them to worlds and all players can open them and take loots. This plugin is most compatible from 1.8 to 1.19.4 Minecraft versions.</p>
 
-<p align="center"><b>If you are using legacy versions, download older RandomLootChest version. Newer versions are not officially supported!</b></p>
+<p align="center"><b>If you are using legacy versions, download older RandomLootChest version. Legacy versions are not officially supported!</b></p>
 
 <p align="center">
   <img src="https://i.imgur.com/uL8z2c4.png"/>
