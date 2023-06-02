@@ -43,14 +43,10 @@
 <p align="center">Okay, so now if we know that there are now 2 chests, let's place one chest. We need to place chest block anywhere, use <b>/randomlootchest wand</b>, left click on placed chest and select chest. After that, you should get this message:</p>
 
 <p align="center">
-  <img src="https://i.imgur.com/yssROKI.png"/>
+  <img src="https://i.imgur.com/KR3HFgP.png"/>
 </p>
 
 <p align="center">If you want remove chest, just right click on placed chest with Chest Wand and that's all!</p>
-
-<p align="center">
-  <img src="https://i.imgur.com/yssROKI.png"/> 
-</p>
 
 <h3 align="center">MMOItems in chests</h3>
 
