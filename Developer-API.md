@@ -17,7 +17,8 @@
 <li><b>CooldownExpiredEvent</b>: This event fires when cooldown on specific chest has expired for player</li>
 <li><b>CooldownSetEvent</b>: This event fires when cooldown on chest has been set</li>
 <li><b>ExtensionDisableEvent</b>: This event fires when any extension has been disabled</li>
-<li><b>ExtensionEnableEvent</b>: This event fires when any extension has been enabled</li></ul>
+<li><b>ExtensionEnableEvent</b>: This event fires when any extension has been enabled</li>
+<li><b>PlayerInteractChestEvent</b>: This event fires when player interacts with chest from this plugin</li></ul>
 <br>
 <p align="center">
   <img src="https://i.imgur.com/NPWKgjz.png"/>
@@ -40,7 +41,7 @@
   <dependency>
     <groupId>com.github.MrABCDevelopment</groupId>
     <artifactId>RandomLootChest</artifactId>
-    <version>1.6.0-BETA</version>
+    <version>v1.7.1</version>
     <scope>provided</scope>
   </dependency>
 </dependencies>
@@ -48,13 +49,14 @@
 
 <p>Let's get into it! There are few requirements if you want your extension to work:
 <ul><li>Main class of your Extension project</li>
-<li>extension.yml have 4 attributes (3 of them are required to work)</li></ul>
+<li>extension.yml have 5 attributes (3 of them are required to work)</li></ul>
 
 So, first we need to know is how to fill extension.yml file. Let's start with all things that we can put into this file:
 <ul><li><b>name</b> - it's an Extension name</li>
 <li><b>main</b> - this is really important one, here you put path to your class, like: me.dreamdevs.github.randomlootchest.RandomLootChestMain</li>
 <li><b>version</b> - it's version of your project</li>
 <li><b>author</b> - it's an optional one, but you can put your name here</li>
+<li><b>icon</b> - it's an optional one; here you put material that will show in extension menu
 <br>
 Let's start with some coding...
 
