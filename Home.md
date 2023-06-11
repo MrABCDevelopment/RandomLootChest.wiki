@@ -5,7 +5,7 @@
 <h1 align="center"><b>RandomLootChest Official Wiki</b></h1>
 <p align="center">This wiki provides all stuff you should know about features. There are a lot of features in this plugin, but first you should know is that what is <b>RandomLootChest</b>?</p>
 
-<p align="center"><b>RandomLootChest</b> is a Minecraft plugin that allows create custom chests, add them to worlds and all players can open them and take loots. This plugin is most compatible from 1.8 to 1.19.4 Minecraft versions.</p>
+<p align="center"><b>RandomLootChest</b> is a Minecraft plugin that allows create custom chests, add them to worlds and all players can open them and take loots. This plugin is most compatible from 1.8 to 1.20 Minecraft versions.</p>
 
 <p align="center"><b>If you are using legacy versions, download older RandomLootChest version. Legacy versions are not officially supported!</b></p>
 
@@ -17,7 +17,7 @@
   <ul>
     <li><b>Plugin Supports: YAML, MySQL and SQLite databases</b></li>
     <li><b>Easy and clean configuration files</b></li>
-    <li><b>Versions 1.13-1.19.4 - all officially supported</b></li>
+    <li><b>Versions 1.13-1.20 - all officially supported</b></li>
     <li><b>MMOItems and PlaceholderAPI support</b></li>
     <li><b>Combat Blocker - prevent opening chests by players while they're in combat!</b></li>
     <li><b>Developer API</b></li>
