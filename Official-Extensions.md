@@ -1,10 +1,4 @@
-<h1 align="center"><bold>Official Extensions</bold></h1>
-
-<p align="center">RandomLootChest offers official extensions that allows you to do more with them, but they are not required to properly use plugin by itself. This page of Wiki has all information about official extensions and their configuration.</p>
-
-<h1></h1>
-
-<h2 align="center"><bold>VaultExtension</bold></h2>
+<h1 align="center"><bold>VaultExtension</bold></h1>
 <p align="center">This extension hooks with Vault API and allows to add or remove money from players. It may be useful when you want to reward players. You have to remember - Vault is an API and It isn't standalone plugin, It only hooks with other plugins, so be sure that you have something like Essentials or your own economy plugin.</p>
 
 <p>This extension has one config file that contains three sections: <bold>messages, broadcast and chests</bold>.
