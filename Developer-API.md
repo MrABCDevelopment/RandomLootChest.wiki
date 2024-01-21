@@ -41,7 +41,7 @@
   <dependency>
     <groupId>com.github.MrABCDevelopment</groupId>
     <artifactId>RandomLootChest</artifactId>
-    <version>v1.7.1</version>
+    <version>v1.8.4.1</version>
     <scope>provided</scope>
   </dependency>
 </dependencies>
@@ -79,7 +79,7 @@ public class ExampleMain extends Extension {
 ```
 
 <h1 align="center">Is there any published API?</h1>
-<p align="center">Unfortunately, there's not yet published API on any website, but you can find classes to use in your project right here: <a href="https://github.com/MrABCDevelopment/RandomLootChest/tree/main/src/main/java/me/dreamdevs/github/randomlootchest/api">api package</a></p>
+<p align="center">Unfortunately, there's not yet published API on any website, but you can find classes to use in your project right here: <a href="https://github.com/MrABCDevelopment/RandomLootChest/tree/main/chest-api/src/main/java/me/dreamdevs/randomlootchest/api">api package</a></p>
 
 <h1 align="center">Will I get any support, if I publish my extension project?</h1>
 <p align="center">Of course you will get any support, even if you don't publish your extension project.</p>
