@@ -18,7 +18,7 @@
     <li><b>Plugin Supports: YAML, MySQL and SQLite databases</b></li>
     <li><b>Easy and clean configuration files</b></li>
     <li><b>Versions 1.13-1.20 - all officially supported</b></li>
-    <li><b>MMOItems and PlaceholderAPI support</b></li>
+    <li><b>MMOItems, MythicMobs, HeadDB and PlaceholderAPI support</b></li>
     <li><b>Combat Blocker - prevent opening chests by players while they're in combat!</b></li>
     <li><b>Developer API</b></li>
     <li><b>RandomLootChest Extensions - new and experimental way to create some features by community (look at the Developer API section)</b></li>
@@ -33,7 +33,6 @@
 <p align="center">
   <ul>
     <li><b>/randomlootchest wand</b> - gives magic RandomLootChest wand</li>
-    <li><b>/randomlootchest save</b> - saves all locations</li>
     <li><b>/randomlootchest reload</b> - reloads configuration files</li>
     <li><b>/randomlootchest chests</b> - shows chests, information about them</li>
     <li><b>/randomlootchest extensions</b> - basic menu, where you can find all extensions installed on server</li>
