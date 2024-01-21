@@ -5,7 +5,7 @@
 <ul>
 <li><bold>Messages</bold> section allows you to customize messages that are displayed to player, when he opens the chest (except Broadcast message, which is visible for all players),</li>
 <li><bold>Broadcast section</bold> when enabled, every time someone finds (for example) 50 dollars, then message will appear to all players.</li>
-<li><bold>Chests section</bold> this section requires chest id and values>: **min-money-amount;max-money-amount;chance**. They're all real numbers. Last argument has to be between 0 and 1, where 0 represents 0% and 1 represents 100%</li>
+<li><bold>Chests section</bold> this section requires chest id and values>: min-money-amount;max-money-amount;chance. They're all real numbers. Last argument has to be between 0 and 1, where 0 represents 0% and 1 represents 100%</li>
 </ul>
 
 This is default configuration file:
