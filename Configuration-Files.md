@@ -3,39 +3,85 @@
 </p>
 
 <h2 align="center">Main configuration file - config.yml</h2>
-<p align="center">All general options are in config.yml file, like databases, plugin features, etc.</p>
-<p><b>update-checker:</b> this option allows to on/off update information every several minutes. The value is set <b>true</b> by default <br><br>
-<b>random-chests:</b> this option allows to on/off randomize chests. If player opens a chest while this option is set to true, then random chest will open to the player. <br><br>
-<b>holograms-on-chests:</b> currently this option works only with HolographicDisplays - it sends hologram with information about the cooldown <br><br>
-<b>combat.enable:</b> this one is pretty obvious - if it is enabled, then combat functions will work <br><br>
-<b>combat.time:</b> this is time, which players cannot open any chest (combat functions)<br><br>
-<b>chest-add-sound:</b> here you put any minecraft sound from api docs<br><br>
-<b>database.use:</b> decide if you want to use database<br><br>
-<b>database.type:</b> decide which type of database you want to use (YAML, MySQL, SQLite)<br><br>
-<b>database.auto-save-time:</b> here is time in seconds. Every these seconds, minutes all data will save into database.<br><br>
-<b>database.host:</b> here is host to your database<br><br>
-<b>database.user:</b> here is user to your database<br><br>
-<b>database.password:</b> here you put password to your database<br><br>
-<b>database.database:</b> set the database name<br><br>
-<b>database.port:</b> database port, default <b>3306</b><br><br>
-</p>
+
+<p>Main configuration file is seperated into 3 configuration sections.</p>
+
+```
+GeneralSettings:
+  Use-Update-Checker: true
+  Use-Random-Chests: false
+  Use-Personal-Cooldown: true
+  Use-Rounded-Cooldown-Format: false
+  Use-Combat-Blocker: true
+  Use-Combat-Action-Bar: true
+  Combat-Blocker-Timer: 20
+Database:
+  Use-Database: false
+  Auto-Save-Time: 300
+  Type: YAML
+  User: user
+  Password: password
+  Host: localhost
+  Port: 3306
+  Database-Name: randomlootchest
+Wand-Item:
+  DisplayName: '&6Chest Wand'
+  Use-Permission: true
+```
 
 <h2 align="center">Messages configuration - messages.yml</h2>
 
 ```
-messages:
-  loaded-messages: '&aLoaded {MESSAGES} messages!'
-  not-player: '&cConsole cannot perform this command!'
-  chest-command-correct-usage: '&cCorrect usage /randomlootchest <subcommand>'
-  chest-command-reload: '&aReloaded all configuration files!'
-  locations-saved: '&aSaved all chests locations!'
-  add-chest: '&aAdded new chest: {CHEST}&a at location: {LOCATION}!'
-  remove-chest: '&cRemoved chest!'
-  gamechest-cooldown: 'Please wait {TIME} to open this chest!'
-  found-money: 'You found: {MONEY}$'
-  lost-money: 'You lost: {MONEY}$'
-  hologram-on-chest: '&cTime to open chest: {TIME}'
-  combat-cooldown: '&cYou cannot open any chest when you are in combat!'
+ChestMessages:
+  Cooldown-Message: '&cHey! You have to wait %TIME% until you open this chest!'
+  Place-On-Map-Message: '&aYou placed %TYPE% Chest &aat location: %LOCATION%'
+  Remove-From-Map-Message: '&aYou removed %TYPE% Chest &afrom map!'
+  No-Id-Message: '&cPlease type an ID!'
+  Current-Exists-Message: '&cChest with this Id exists!'
+  Created-Chest-Message: '&aPerfect! You created new chest!'
+GeneralMessages:
+  Combat-Message: '&cYou are in combat for %TIME%!'
+  Combat-Expired: '&aYou are no longer in combat!'
+  Loaded-Messages: '&aLoaded %AMOUNT% messages!'
+  Not-Player: '&cConsole cannot perform this command!'
+  Locations-Saved: '&aLocations saved!'
+  No-Permission: '&cYou do not have permission to perform this command!'
+  No-Argument: '&cThis argument does not exist!'
+  No-Arguments: '&cThere are no arguments for this sub command!'
+  No-Chest: '&cCouldn''t find any chest!'
+  No-Extension: '&cCouldn''t find extension with that name.'
+  Extension-Config-Reloaded: '&aReloaded %EXTENSION_NAME% configuration file!'
+ItemsMessages:
+  No-Id: '&cNo Id for new item...'
+  Set-Chance: '&cYou must set chance!'
+  No-Item: '&cYou cannot add air to the items...'
+  Item-Exists: '&cItem with this Id exist!'
+  Item-Not-Exists: '&cItem with this Id does not exist!'
+  Added-Item: '&aYou added new item to items!'
+  Removed-Item: '&aYou removed item from items!'
+Commands:
+  Correct-Usage: '&cCorrect usage /randomlootchest <subcommand>'
+  Reload-Files: '&aReloaded all configuration files!'
+  Reload-Messages: '&aReloaded messages!'
+  Reload-Items: '&aReloaded items (items.yml)!'
+  Reload-Chests: '&aReloaded all chests!'
+  Reload-Config: '&aReloaded main configuration file (config.yml)!'
+Menu:
+  Chest-Reload:
+    Title: Reload Menu
+    Reload-All-Chests-Name: '&aReload Chests'
+    Reload-Config-Name: '&aReload config.yml'
+    Reload-Messages-Name: '&aReload messages.yml'
+    Reload-Items-Name: '&aReload items.yml'
+    Reload-All-Name: '&aReload All'
+  Extensions:
+    Title: Extensions Menu
+  Place-Chest:
+    Title: Place Chest
+  Chests:
+    Title: Chests Menu
+  Items:
+    Title: Items Menu
 ```
 
 <h2 align="center">Items configuration - items.yml</h2>
@@ -47,19 +93,4 @@ Items:
     Amount: 64
     DisplayName: '&6Example Stone'
     Chance: 0.9
-```
-
-<h2 align="center">Starter items configuration - starter.yml</h2>
-
-```
-lore-id-text: '&6Starter Item'
-
-use-starter-items: true
-
-starter-items:
-  - IRON_HELMET:1
-  - IRON_CHESTPLATE:1
-  - IRON_LEGGINGS:1
-  - IRON_BOOTS:1
-  - IRON_SWORD:1:&b&This sword:&7Is the best;&8in the world!
 ```
