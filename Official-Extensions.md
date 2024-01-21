@@ -28,3 +28,6 @@ Broadcast:
 Chests:
   default: 0.0;10.0;0.5
 ```
+
+<h1 align="center"><bold>StarterExtension</bold></h1>
+<p align="center">This extension prepares your server to basic functions of ChestPvP server. Start your adventure with items!</p>
